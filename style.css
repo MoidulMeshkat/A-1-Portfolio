@@ -20,7 +20,7 @@ img{
     margin:auto;
     padding: 0 20px;
 }
-ul{
+.navbar ul{
     display:flex;
     list-style: none;
     gap: 32px;
@@ -137,4 +137,76 @@ body{
 }
 .card-content{
     padding: 18px;
+}
+.pricing-section{
+    padding: 100px 0;
+}
+.pricing-title{
+    text-align: center;
+    font-size: 56px;
+    font-weight: 700;
+}
+.pricing-subtitle{
+    text-align: center;
+    color: #6B7280;
+    margin-top: 12px;
+}
+.pricing-cards{
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 60px;
+}
+.price-card{
+    width: 33.33%;
+    background-color: #FFFFFF;
+    border: 1px solid #E5E7EB;
+    border-radius: 12px;
+    padding: 40px;
+}
+.active{
+    background:#0F172A;
+    color: white
+}
+.plan-name{
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    color: #6B7280;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+.price-card h3{
+    font-size: 48px;
+    font-weight: 700;
+    color:#0F172A;
+}
+.price-card span{
+    display: block;
+    font-size: 14px;
+    color: #6B7280;
+    margin-top: 5px;
+}
+.price-card hr{
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #E5E7EB;
+}
+.price-card ul{
+    list-style: disc;
+    padding-left: 20px;
+}
+.price-card ul li{
+    margin-bottom: 12px;
+    color:#475569;
+    line-height: 24px;
+
+}
+.active .plan-name,
+.active span,.active li{
+    color:#E2E8F0;
+}
+.active h3{
+    color:#FFFFFF;
 }
