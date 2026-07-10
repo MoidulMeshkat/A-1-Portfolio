@@ -46,17 +46,19 @@ a{
 
 }
 .hero-section{
-    background-image: url("./assets/banner.jpg");
+ background:
+        linear-gradient(rgba(0, 0, 0, 0.497), rgba(0, 0, 0, 0.5)),
+        url("./assets/banner.jpg");
     background-size: cover;
     background-position: center;
-    /* padding: 120px 0;*/
-   min-height: 760px;   /* 650 */
+    background-repeat: no-repeat;
+
+    min-height: 760px;
     padding-top: 130px;
     text-align: center;
-    background-repeat: no-repeat;
 }
 .text-one h1{
-    font-size: 96px;
+    font-size: 100px;
     font-weight: 700;
     color: #FFFFFF;
     line-height: 1.05;
