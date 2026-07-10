@@ -165,7 +165,7 @@ body{
     border: 1px solid #E5E7EB;
     border-radius: 12px;
     padding: 32px;
-    min-height: 580px;
+    min-height: 570px;
     display: flex;
     flex-direction: column;
 }
@@ -178,7 +178,7 @@ body{
     font-weight: 700;
     margin-bottom: 10px;
     text-transform: uppercase;
-    color: #6B7280;
+    color: #63c1cc;
     letter-spacing: 1px;
     margin-bottom: 10px;
 }
@@ -232,4 +232,75 @@ body{
     background:#2563EB;
     color:white;
     border:none;
+}
+.schedule{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    gap: 20px;
+}
+.day-one{
+    border: 1px solid #09ddf0;
+    background: #66ec1f;
+    min-width: 33.33%;
+    padding: 32px;
+    font-size: 14px;
+    border-radius: 12px;
+    min-height: 350px;
+    /* display: flex; */
+    flex-direction: column;
+    font-weight: 450;
+}
+.day-one h3{
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.day-one ul{
+   text-align: left;
+   line-height: 24px;
+}
+.day-two{
+    border: 1px solid #09ddf0;
+    background: #86e7b6;
+    min-width: 33.33%;
+    padding: 32px;
+    font-size: 14px;
+    border-radius: 12px;
+    min-height: 350px;
+    /* display: flex; */
+    flex-direction: column;
+    font-weight: 450;
+}
+
+.day-two h3{
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.day-two ul{
+   text-align: left;
+   line-height: 24px;
+}
+
+.day-three{
+    border: 1px solid #09ddf0;
+    background: #72cff0;
+    min-width: 33.33%;
+    padding: 32px;
+    font-size: 14px;
+    border-radius: 12px;
+    min-height: 350px;
+    /* display: flex; */
+    flex-direction: column;
+    font-weight: 450;
+}
+.day-three h3{
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+.day-three ul{
+   text-align: left;
+   line-height: 24px;
 }
