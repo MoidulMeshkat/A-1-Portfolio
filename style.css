@@ -258,7 +258,7 @@ body{
 }
 .day-one ul{
    text-align: left;
-   line-height: 24px;
+   line-height: 45px;
 }
 .day-two{
     border: 1px solid #09ddf0;
@@ -280,7 +280,7 @@ body{
 }
 .day-two ul{
    text-align: left;
-   line-height: 24px;
+   line-height: 45px;
 }
 
 .day-three{
@@ -302,5 +302,44 @@ body{
 }
 .day-three ul{
    text-align: left;
-   line-height: 24px;
+   line-height: 50px;
+}
+.f-section{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 0;
+    
+}
+.all-logo{
+    display:flex;
+    gap:20px;
+    align-items: center;
+}
+.all-logo img{
+    width: 24px;
+    height:24px;
+    cursor:pointer;
+}
+.f-section article:first-child img{
+    width:140px;
+    height:auto;
+}
+footer{
+    background-color:#0F172A;
+    padding: 20px;
+}
+footer hr{
+    border:none;
+    border-top: 1px solid rgba(255, 255, 255, .15)
+}
+.last{
+    align-items: center;
+    color:#94A3B8;
+    padding:20px 0;
+    font-size: 14px;
+}
+footer{
+    color:white;
+    margin-top: 50px;
 }
